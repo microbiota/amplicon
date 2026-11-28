@@ -35,7 +35,11 @@ Input otutab and metadata, and manual set metadata column names.
 ggplot2 show line plot, and/or standard error
 }
 \details{
-
+By default, returns a list with the curve and plot data
+\itemize{
+\item{most used indices: "observed", "chao1", "diversity_shannon", "evenness_simpson"}
+\item{other used indices: "diversity_inverse_simpson", "diversity_gini_simpson", "diversity_fisher",  "diversity_coverage", "evenness_camargo", "evenness_pielou", "evenness_evar", "evenness_bulla", "dominance_dbp",  "dominance_dmn", "dominance_absolute","dominance_relative", "dominance_simpson", "dominance_core_abundance" ,  "dominance_gini", "rarity_log_modulo_skewness", "rarity_low_abundance", "rarity_noncore_abundance",  "rarity_rare_abundance"}
+}
 }
 \examples{
 # rare plot with otutab and metadata
@@ -51,17 +55,21 @@ result = alpha_rare_all(ps = ps, group = "Group", method = "chao1", start = 1000
 result[[4]]# output group curve with CI plot
 }
 \references{
-Yong-Xin Liu, Yuan Qin, Tong Chen, Meiping Lu, Xubo Qian, Xiaoxuan Guo & Yang Bai.
-A practical guide to amplicon and metagenomic analysis of microbiome data.
-Protein Cell, 2020(41), 1-16, DOI: \url{https://doi.org/10.1007/s13238-020-00724-8}
+Hao Luo, et al. 2026.
+EasyAmplicon 2: Expanding PacBio and Nanopore Long Amplicon Sequencing Analysis Pipeline for Microbiome.
+Advanced Science 13 DOI: \url{https://doi.org/10.1002/advs.202512447}
 
-Jingying Zhang, Yong-Xin Liu, Na Zhang, Bin Hu, Tao Jin, Haoran Xu, Yuan Qin, Pengxu Yan, Xiaoning Zhang, Xiaoxuan Guo, Jing Hui, Shouyun Cao, Xin Wang, Chao Wang, Hui Wang, Baoyuan Qu, Guangyi Fan, Lixing Yuan, Ruben Garrido-Oter, Chengcai Chu & Yang Bai.
-NRT1.1B is associated with root microbiota composition and nitrogen use in field-grown rice.
-Nature Biotechnology, 2019(37), 6:676-684, DOI: \url{https://doi.org/10.1038/s41587-019-0104-4}
+Salsabeel Yousuf, et al. 2024.
+Unveiling microbial communities with EasyAmplicon: A user-centric guide to perform amplicon sequencing data analysis
+iMetaOmics 1: e42, DOI: \url{https://doi.org/10.1002/imo2.42}
+
+Yong-Xin Liu, et al. 2023.
+EasyAmplicon: An easy-to-use, open-source, reproducible, and community-based pipeline for amplicon data analysis in microbiome research
+iMeta 2: e83, DOI: \url{https://doi.org/10.1002/imt2.83}
 }
 \seealso{
 alpha_boxplot alpha_rare
 }
 \author{
-Contact: Tao Wen \email{2018203048@njau.edu.cn}, Yong-Xin Liu \email{yxliu@genetics.ac.cn}
+Contact: Tao Wen \email{2018203048@njau.edu.cn}, Yong-Xin Liu \email{liuyongxin@caas.cn}
 }

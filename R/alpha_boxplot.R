@@ -20,12 +20,20 @@
 #' \item{other used indices: berger_parker, buzas_gibson, dominance, equitability, jost, jost1, reads, robbins, simpson, shannon_2, shannon_10}
 #' }
 #' @return ggplot2 object.
-#' @author Contact: Yong-Xin Liu \email{yxliu@@genetics.ac.cn}
+#' @author Contact: Yong-Xin Liu \email{liuyongxin@@caas.cn}
 #' @references
 #'
-#' Yong-Xin Liu, Yuan Qin, Tong Chen, Meiping Lu, Xubo Qian, Xiaoxuan Guo & Yang Bai.
-#' A practical guide to amplicon and metagenomic analysis of microbiome data.
-#' Protein Cell, 2020(41), 1-16, DOI: \url{https://doi.org/10.1007/s13238-020-00724-8}
+#' Hao Luo, et al. 2026.
+#' EasyAmplicon 2: Expanding PacBio and Nanopore Long Amplicon Sequencing Analysis Pipeline for Microbiome.
+#' Advanced Science 13 DOI: \url{https://doi.org/10.1002/advs.202512447}
+#'
+#' Salsabeel Yousuf, et al. 2024.
+#' Unveiling microbial communities with EasyAmplicon: A user-centric guide to perform amplicon sequencing data analysis
+#'iMetaOmics 1: e42, DOI: \url{https://doi.org/10.1002/imo2.42}
+#'
+#' Yong-Xin Liu, et al. 2023.
+#' EasyAmplicon: An easy-to-use, open-source, reproducible, and community-based pipeline for amplicon data analysis in microbiome research
+#' iMeta 2: e83, DOI: \url{https://doi.org/10.1002/imt2.83}
 #'
 #' @seealso alpha_barplot
 #' @examples

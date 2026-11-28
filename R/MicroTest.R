@@ -27,12 +27,20 @@
 #' \item{other used indices: dpcoa jsd manhattan euclidean canberra kulczynski jaccard gower altGower morisita horn mountford raup binomial chao cao w -1 c wb r I e t me j sor m -2 co}
 #' }
 #' @return stat table
-#' @author Contact: Tao Wen \email{2018203048@@njau.edu.cn}, Yong-Xin Liu \email{yxliu@@genetics.ac.cn}
+#' @author Contact: Tao Wen \email{2018203048@@njau.edu.cn}, Yong-Xin Liu \email{liuyongxin@@caas.cn}
 #' @references
 #'
-#' Jingying Zhang, Yong-Xin Liu, Na Zhang, Bin Hu, Tao Jin, Haoran Xu, Yuan Qin, Pengxu Yan, Xiaoning Zhang, Xiaoxuan Guo, Jing Hui, Shouyun Cao, Xin Wang, Chao Wang, Hui Wang, Baoyuan Qu, Guangyi Fan, Lixing Yuan, Ruben Garrido-Oter, Chengcai Chu & Yang Bai.
-#' NRT1.1B is associated with root microbiota composition and nitrogen use in field-grown rice.
-#' Nature Biotechnology, 2019(37), 6:676-684, DOI: \url{https://doi.org/10.1038/s41587-019-0104-4}
+#' Hao Luo, et al. 2026.
+#' EasyAmplicon 2: Expanding PacBio and Nanopore Long Amplicon Sequencing Analysis Pipeline for Microbiome.
+#' Advanced Science 13 DOI: \url{https://doi.org/10.1002/advs.202512447}
+#'
+#' Salsabeel Yousuf, et al. 2024.
+#' Unveiling microbial communities with EasyAmplicon: A user-centric guide to perform amplicon sequencing data analysis
+#'iMetaOmics 1: e42, DOI: \url{https://doi.org/10.1002/imo2.42}
+#'
+#' Yong-Xin Liu, et al. 2023.
+#' EasyAmplicon: An easy-to-use, open-source, reproducible, and community-based pipeline for amplicon data analysis in microbiome research
+#' iMeta 2: e83, DOI: \url{https://doi.org/10.1002/imt2.83}
 #'
 #' @seealso BetaDiv beta_pcoa beta_cpcoa
 #' @examples
@@ -92,34 +100,34 @@ MicroTest = function(otu = NULL, map = NULL, ps = ps,
   unif = phyloseq::distance(ps, method=dist)
 
 # adonis#----
-  if (Micromet == "adonis") {
-    ado =  vegan::adonis(unif ~ map$Group,permutations = 999)
-    a = round(as.data.frame(ado$aov.tab[5])[1,1],3)
-    R2 = paste("adonis:R ",a, sep = "")
-    b = as.data.frame(ado$aov.tab[6])[1,1]
-    p_v = paste("p: ",b, sep = "")
-    title1 = paste(R2," ",p_v, sep = "")
-    title1
-  }
+  # if (Micromet == "adonis") {
+  #   ado =  vegan::adonis2(unif ~ map$Group,permutations = 999)
+  #   a = round(as.data.frame(ado$aov.tab[5])[1,1],3)
+  #   R2 = paste("adonis:R ",a, sep = "")
+  #   b = as.data.frame(ado$aov.tab[6])[1,1]
+  #   p_v = paste("p: ",b, sep = "")
+  #   title1 = paste(R2," ",p_v, sep = "")
+  #   title1
+  # }
 
 # MRPP#----
-  if (Micromet == "MRPP") {
-    dat.mrpp = mrpp(unif, map$Group)
-    a = round(dat.mrpp$delta,3)
-    R2 = paste("MRPP.delta ",a, sep = "")
-    p_v = paste("p: ",round(dat.mrpp$Pvalue,3), sep = "")
-    title1 = paste(R2," ",p_v, sep = "")
-    title1
-  }
+  # if (Micromet == "MRPP") {
+  #   dat.mrpp = mrpp(unif, map$Group)
+  #   a = round(dat.mrpp$delta,3)
+  #   R2 = paste("MRPP.delta ",a, sep = "")
+  #   p_v = paste("p: ",round(dat.mrpp$Pvalue,3), sep = "")
+  #   title1 = paste(R2," ",p_v, sep = "")
+  #   title1
+  # }
 
 # anosim#----
-  if (Micromet == "anosim") {
-    dat.ano = anosim(unif, map$Group)
-    a = round(dat.ano$statistic,3)
-    R2 = paste("ANOSIM.r ",a, sep = "")
-    p_v = paste("p: ",round(dat.ano$signif,3), sep = "")
-    title1 = paste(R2," ",p_v, sep = "")
-    title1
-  }
-  return(title1)
+  # if (Micromet == "anosim") {
+  #   dat.ano = anosim(unif, map$Group)
+  #   a = round(dat.ano$statistic,3)
+  #   R2 = paste("ANOSIM.r ",a, sep = "")
+  #   p_v = paste("p: ",round(dat.ano$signif,3), sep = "")
+  #   title1 = paste(R2," ",p_v, sep = "")
+  #   title1
+  # }
+  # return(title1)
 }
