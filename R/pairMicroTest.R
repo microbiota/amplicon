@@ -113,23 +113,23 @@ pairMicroTest=function(ps=ps, Micromet="anosim", dist="bray"){
       # P[i]=p_v
     }
 
-    gg =map$Group
-    if (Micromet == "adonis") {
-      ado= adonis(unif~gg,permutations=999)
-      a=round(as.data.frame(ado$aov.tab[5])[1,1],3)
-      R2 <- paste("adonis:R ",a, sep="")
-      R[i]=R2
-      b=as.data.frame(ado$aov.tab[6])[1,1]
-      p_v=paste("p: ",b, sep="")
-    }
-    ID[i]=paste(Desep_group[1],Desep_group[2],sep="_VS_")
-    P[i]=p_v
-    R[i]=R2
+  #   gg =map$Group
+  #   if (Micromet == "adonis") {
+  #     ado= adonis2(unif~gg,permutations=999)
+  #     a=round(as.data.frame(ado$aov.tab[5])[1,1],3)
+  #     R2 <- paste("adonis:R ",a, sep="")
+  #     R[i]=R2
+  #     b=as.data.frame(ado$aov.tab[6])[1,1]
+  #     p_v=paste("p: ",b, sep="")
+  #   }
+  #   ID[i]=paste(Desep_group[1],Desep_group[2],sep="_VS_")
+  #   P[i]=p_v
+  #   R[i]=R2
   }
-  # P
-  # R
-  result=data.frame(ID=ID,stat=R,p=P)
-  result
-
-  return(result)
+  # # P
+  # # R
+  # result=data.frame(ID=ID,stat=R,p=P)
+  # result
+  #
+  # return(result)
 }

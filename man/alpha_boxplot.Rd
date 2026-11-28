@@ -4,7 +4,13 @@
 \alias{alpha_boxplot}
 \title{Plotting alpha diversity boxplot for each group with ANOVA statistics}
 \usage{
-alpha_boxplot(alpha_div, metadata, index = "richness", groupID = "Group")
+alpha_boxplot(
+  alpha_div,
+  metadata,
+  index = "richness",
+  groupID = "Group",
+  outlier = TRUE
+)
 }
 \arguments{
 \item{alpha_div}{alpha diversity matrix, typical output of usearch(-alpha_div)/QIIME/vegan
@@ -39,13 +45,21 @@ alpha_boxplot(alpha_div, metadata, "richness", "Group")
 alpha_boxplot(alpha_div = alpha_div, metadata = metadata, index = "shannon_2", groupID = "Site")
 }
 \references{
-Yong-Xin Liu, Yuan Qin, Tong Chen, Meiping Lu, Xubo Qian, Xiaoxuan Guo & Yang Bai.
-A practical guide to amplicon and metagenomic analysis of microbiome data.
-Protein Cell, 2020(41), 1-16, DOI: \url{https://doi.org/10.1007/s13238-020-00724-8}
+Hao Luo, et al. 2026.
+EasyAmplicon 2: Expanding PacBio and Nanopore Long Amplicon Sequencing Analysis Pipeline for Microbiome.
+Advanced Science 13 DOI: \url{https://doi.org/10.1002/advs.202512447}
+
+Salsabeel Yousuf, et al. 2024.
+Unveiling microbial communities with EasyAmplicon: A user-centric guide to perform amplicon sequencing data analysis
+iMetaOmics 1: e42, DOI: \url{https://doi.org/10.1002/imo2.42}
+
+Yong-Xin Liu, et al. 2023.
+EasyAmplicon: An easy-to-use, open-source, reproducible, and community-based pipeline for amplicon data analysis in microbiome research
+iMeta 2: e83, DOI: \url{https://doi.org/10.1002/imt2.83}
 }
 \seealso{
 alpha_barplot
 }
 \author{
-Contact: Yong-Xin Liu \email{yxliu@genetics.ac.cn}
+Contact: Yong-Xin Liu \email{liuyongxin@caas.cn}
 }

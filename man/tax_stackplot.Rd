@@ -10,7 +10,8 @@ tax_stackplot(
   topN = 8,
   groupID = "Group",
   style = "group",
-  sorted = "abundance"
+  sorted = "abundance",
+  subgroup = NULL
 )
 }
 \arguments{
@@ -25,6 +26,8 @@ tax_stackplot(
 \item{style}{group or sample, default group}
 
 \item{sorted}{Legend sorted type, default abundance, alternative alphabet}
+
+\item{subgroup}{Group samples with supplied subgroup to compute avrage values.}
 }
 \value{
 ggplot2 object.

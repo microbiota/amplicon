@@ -16,7 +16,7 @@ ggplot2 object.
 Visualize mapdata. Finally, return a ggplot2 object.
 }
 \details{
-By default, returns  mapadd[\link{1}] is ggplot object
+By default, returns  mapadd[[1]] is ggplot object
 The available style include the following:
 \itemize{
 \item{phylum: color by phylum}
@@ -32,17 +32,21 @@ mapadd = tax_maptree(mapdata)
 (p = mapadd[[1]])
 }
 \references{
-Yong-Xin Liu, Yuan Qin, Tong Chen, Meiping Lu, Xubo Qian, Xiaoxuan Guo & Yang Bai.
-A practical guide to amplicon and metagenomic analysis of microbiome data.
-Protein Cell, 2020, DOI: \url{https://doi.org/10.1007/s13238-020-00724-8}
+Hao Luo, et al. 2026.
+EasyAmplicon 2: Expanding PacBio and Nanopore Long Amplicon Sequencing Analysis Pipeline for Microbiome.
+Advanced Science 13 DOI: \url{https://doi.org/10.1002/advs.202512447}
 
-Jingying Zhang, Yong-Xin Liu, Na Zhang, Bin Hu, Tao Jin, Haoran Xu, Yuan Qin, Pengxu Yan, Xiaoning Zhang, Xiaoxuan Guo, Jing Hui, Shouyun Cao, Xin Wang, Chao Wang, Hui Wang, Baoyuan Qu, Guangyi Fan, Lixing Yuan, Ruben Garrido-Oter, Chengcai Chu & Yang Bai.
-NRT1.1B is associated with root microbiota composition and nitrogen use in field-grown rice.
-Nature Biotechnology, 2019(37), 6:676-684, DOI: \url{https://doi.org/10.1038/s41587-019-0104-4}
+Salsabeel Yousuf, et al. 2024.
+Unveiling microbial communities with EasyAmplicon: A user-centric guide to perform amplicon sequencing data analysis
+iMetaOmics 1: e42, DOI: \url{https://doi.org/10.1002/imo2.42}
+
+Yong-Xin Liu, et al. 2023.
+EasyAmplicon: An easy-to-use, open-source, reproducible, and community-based pipeline for amplicon data analysis in microbiome research
+iMeta 2: e83, DOI: \url{https://doi.org/10.1002/imt2.83}
 }
 \seealso{
 data_to_maptree
 }
 \author{
-Contact: Tao Wen, Yong-Xin Liu \email{metagenome@126.com}
+Contact: Tao Wen \email{2018203048@njau.edu.cn}, Yong-Xin Liu \email{liuyongxin@caas.cn}
 }
