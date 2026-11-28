@@ -64,8 +64,8 @@ alpha_barplot <- function(alpha_div, metadata, index = "richness", groupID = "ge
   # 测试默认参数
   # library(amplicon)
   # index = "richness"
-  # groupID = "genotype"
-  # metadata = subset(metadata, genotype %in% c("KO","OE"))
+  # groupID = "Group"
+  # metadata = subset(metadata, Group %in% c("KO","OE","WT"))
 
   # 交叉筛选
   idx = rownames(metadata) %in% rownames(alpha_div)
@@ -134,7 +134,8 @@ alpha_barplot <- function(alpha_div, metadata, index = "richness", groupID = "ge
   max=max(df[,c(index)])
   min=min(df[,index])
   x = df[,c("group",index)]
-  y = x %>% group_by(group) %>% summarise_(Max=paste('max(',index,')',sep=""))
+  # y = x %>% group_by(group) %>% summarise_(Max=paste('max(',index,')',sep=""))
+  y = x %>% group_by(group) %>% summarise(Max = max(!!sym(index)))
   y=as.data.frame(y)
   rownames(y)=y$group
   df$y=y[as.character(df$group),]$Max + (max-min)*0.05
